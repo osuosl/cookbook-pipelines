@@ -5,6 +5,12 @@ updates:
     directory: /
     schedule:
       interval: weekly
+    # Pinned to what cinc-workstation ships; bump them by hand with it.
+    ignore:
+      - dependency-name: faraday-http-cache
+      - dependency-name: git
+      - dependency-name: mixlib-shellout
+      - dependency-name: octokit
   - package-ecosystem: github-actions
     directory: /
     schedule:

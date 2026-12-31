@@ -103,7 +103,8 @@ cookbook via JCasC job-dsl.
 - The Gemfile pins those gems to the exact versions cinc-workstation
   ships so CI exercises what production runs. Bump them only when
   cinc-workstation itself moves, and update `.ruby-version` / rubocop's
-  `TargetRubyVersion` / the CI matrix together.
+  `TargetRubyVersion` / the CI matrix together. Dependabot ignores them, so
+  check the versions when cinc-workstation moves.
 - Local dev uses rvm (`ruby-3.4.5@cookbook-pipelines`) purely to run the
   tests; bundler is a dev/test tool here, never a runtime one.
 - **Branch-agnostic**: never hardcode `master`/`main`. Cookbook operations use
